@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:backgroundTint="@color/white"
+    tools:context=".pages.UpdateBook">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="409dp"
+        android:layout_height="729dp"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="-14dp"
+        tools:ignore="MissingConstraints">
+        <EditText
+            android:id="@+id/update_AuthorName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="98dp"
+            android:layout_marginTop="150dp"
+            android:layout_marginEnd="98dp"
+            android:ems="10"
+            android:inputType="text"
+            android:textColorHint="@color/black"
+
+            android:hint="Enter Author Name"
+            android:textColor="@android:color/black"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <EditText
+            android:id="@+id/update_bookName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="98dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="98dp"
+            android:ems="10"
+            android:inputType="text"
+            android:textColor="@android:color/black"
+            android:hint="Enter Book Name"
+            android:textColorHint="@color/black"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/update_AuthorName" />
+
+        <EditText
+            android:id="@+id/update_bookDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="98dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="98dp"
+            android:ems="10"
+            android:textColorHint="@color/black"
+
+            android:inputType="text"
+            android:hint="Enter Book Description"
+            android:textColor="@android:color/black"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/update_bookName" />
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="98dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="98dp"
+            android:textColor="#2e51a2"
+            android:textColorHint="@color/black"
+            android:text="Select Reading  Statues"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/update_bookDescription" />
+        <Spinner
+            android:id="@+id/update_bookStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="98dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="98dp"
+            android:textColorHint="@color/black"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView2"
+            android:entries="@array/bookStatus"
+            />
+        <EditText
+            android:id="@+id/update_NumberOfPages"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="98dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="98dp"
+            android:ems="10"
+            android:inputType="numberSigned"
+            android:textColorHint="@color/black"
+
+            android:textColor="@android:color/black"
+            android:hint="Enter Number Of Pages"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/update_bookStatus" />
+
+        <EditText
+            android:id="@+id/update_CurrentPage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="98dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="98dp"
+            android:ems="10"
+            android:textColorHint="@color/black"
+
+            android:inputType="numberSigned"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:hint="Enter Current Page Number"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/update_NumberOfPages" />
+
+        <Button
+            android:id="@+id/update_Book"
+            android:layout_width="209dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="98dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="98dp"
+            android:backgroundTint="#2e51a2"
+            android:text="Update"
+            android:textColor="@color/white"
+            android:textColorLink="@color/white"
+            app:cornerRadius="0dp"
+
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/update_CurrentPage" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

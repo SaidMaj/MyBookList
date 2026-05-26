@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+    <TextView
+        android:id="@+id/greetingmsg1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="0.05in"
+        android:layout_marginTop="1.5in"
+        android:text="Welcome to MyBook List"
+        android:textColor="#2e51a2"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.406" />
+    <TextView
+        android:id="@+id/greetingmsg2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="0.05in"
+        android:layout_marginTop="0.05in"
+        android:text="Your Reading Journey Starts Here 📚"
+        android:textColor="#2e51a2"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.406" />
+
+    <Button
+        android:id="@+id/login_btn_main"
+        android:layout_width="269dp"
+        android:layout_height="60dp"
+        android:layout_marginLeft="0.43in"
+        android:layout_marginTop="1.5in"
+        android:backgroundTint="#2e51a2"
+        android:gravity="center"
+        android:text="Login"
+        android:textColor="@android:color/white"
+        android:textColorLink="@color/white"
+        android:textSize="20sp"
+        app:cornerRadius="0dp"
+        tools:layout_editor_absoluteX="67dp"
+        tools:layout_editor_absoluteY="598dp" />
+
+    <Button
+        android:id="@+id/create_account_main"
+        android:layout_width="269dp"
+        android:layout_height="60dp"
+        android:layout_marginLeft="0.43in"
+        android:backgroundTint="#2e51a2"
+        android:gravity="center"
+        android:text="Create Account"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:cornerRadius="0dp"
+        tools:layout_editor_absoluteX="67dp"
+        tools:layout_editor_absoluteY="656dp" />
+
+</LinearLayout>
